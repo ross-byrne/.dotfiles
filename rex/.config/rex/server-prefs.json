@@ -1,0 +1,14 @@
+{
+  "rex.server.automatic-restart-enabled": true,
+  "rex.server.block-plugin-reload-enabled": false,
+  "rex.server.run-mode": "bundled",
+  "rex.server.tailnet-allow-tailnet-members": true,
+  "rex.server.tailnet-enabled": true,
+  "rex.server.tailnet-tags": [
+    "tag:rex"
+  ],
+  "rex.server.version-channel": "stable",
+  "rex.server.web-client-origin-patterns": [
+    "https://rex.superlogical.com"
+  ]
+}

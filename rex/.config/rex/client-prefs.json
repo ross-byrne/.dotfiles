@@ -1,0 +1,15 @@
+{
+  "RexAppUpdateChannel": "stable",
+  "Workspace.darkThemeID": "cobalt-foundry",
+  "Workspace.playsProgramActivitySounds": false,
+  "Workspace.showsPaneHeaders": false,
+  "Workspace.sidebarShowsActivity": false,
+  "Workspace.tabIconColorMode": "activeTabs",
+  "Workspace.tabIconTintMode": "off",
+  "Workspace.tabStyle": "horizontal",
+  "Workspace.terminalCellHeightPercent": 20,
+  "Workspace.terminalFontName": "Hack Nerd Font Mono",
+  "Workspace.terminalFontPointSize": 16,
+  "rex.agents.names-sessions": false,
+  "rex.client.remoteControl": true
+}
