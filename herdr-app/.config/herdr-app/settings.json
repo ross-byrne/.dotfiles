@@ -6,5 +6,15 @@
   "font_size": 16,
   "minimum_contrast": 1,
   "font": "Hack Nerd Font Mono",
-  "ui_font": "Hack Nerd Font Mono"
+  "ui_font": "Hack Nerd Font Mono",
+  "layouts": {
+    "main": {
+      "pane_gaps": "off"
+    },
+    "main-nav": {
+      "pane_gaps": "off"
+    }
+  },
+  "font_weight": 400,
+  "terminal_line_height": 1.2
 }

@@ -1,0 +1,14 @@
+{
+  "place": "none",
+  "cloned_from": {
+    "name": "sheet-side",
+    "version": "0.1.21"
+  },
+  "palette": [
+    {
+      "title": "Navigate workspaces in sidebar",
+      "command": "sheet-side-nav.navigate",
+      "words": "spaces switch picker"
+    }
+  ]
+}
