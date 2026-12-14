@@ -115,15 +115,16 @@ export class SidebarMenu {
       closeOverlay(props().overlay);
       run(name, { id });
     } });
+    // wt-worktree, not the shipped worktree mod: it runs wt, so the hooks run.
     const worktree = (label, action) => ({ label, icon: "git-branch", action: () => {
       closeOverlay(props().overlay);
-      openOverlay({ mod: "worktree", kind: "dialog",
-        ...(action === "open" ? { width: 560, height: 480 } : { width: 440, height: 260 }),
+      openOverlay({ mod: "wt-worktree", kind: "dialog",
+        ...(action === "switch" ? { width: 560, height: 480 } : { width: 460, height: 280 }),
         props: { space: id, action } });
     } });
     return [
       command("Rename", "square-pen", "space.rename"),
-      ...(this.git ? [worktree("New worktree", "new"), worktree("Open worktree", "open")] : []),
+      ...(this.git ? [worktree("Switch or create worktree", "switch")] : []),
       ...(this.git === "linked" ? [worktree("Remove worktree", "remove")] : []),
       { label: "Color", icon: "circle-check", action: () => { this.colors = !this.colors; this.colorAt = -1; } },
       { ...command("Close", "x", "space.close"), separated: true },

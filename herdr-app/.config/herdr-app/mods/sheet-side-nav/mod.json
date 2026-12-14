@@ -9,6 +9,16 @@
       "title": "Navigate workspaces in sidebar",
       "command": "sheet-side-nav.navigate",
       "words": "spaces switch picker"
+    },
+    {
+      "title": "Worktree: switch or create",
+      "command": "sheet-side-nav.worktree-switch",
+      "words": "wt worktrunk branch new"
+    },
+    {
+      "title": "Worktree: remove",
+      "command": "sheet-side-nav.worktree-remove",
+      "words": "wt worktrunk close delete"
     }
   ]
 }

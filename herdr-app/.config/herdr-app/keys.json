@@ -16,6 +16,8 @@
     "cmd-n": "space.new",
     "cmd-p": "mod.open:picker",
     "ctrl-b w": "sheet-side-nav.navigate",
+    "ctrl-b shift-g": "sheet-side-nav.worktree-switch",
+    "ctrl-b shift-d": "sheet-side-nav.worktree-remove",
     "cmd-shift-p": "app.palette",
     "cmd-,": "app.settings",
     "cmd-d": "pane.split:right",

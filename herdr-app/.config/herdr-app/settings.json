@@ -7,15 +7,15 @@
   "ui_font": "Hack Nerd Font Mono",
   "layouts": {
     "main": {
-      "pane_gaps": "off"
+      "pane_gaps": "4"
     },
     "main-nav": {
-      "pane_gaps": "off"
+      "pane_gaps": "4"
     }
   },
   "font_size": 16,
   "font_ligatures": false,
   "minimum_contrast": 1,
-  "font_weight": 400,
+  "font_weight": 200,
   "terminal_line_height": 1.2
 }

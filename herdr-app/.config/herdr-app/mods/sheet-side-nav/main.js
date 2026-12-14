@@ -6,6 +6,15 @@ import { SidebarMenu, formatShortcut, icon } from "./menus.js";
 import { SpaceList } from "./spaces.js";
 import { SIDEBAR, DEFAULT_SIDEBAR_WIDTH, expanded, findNode, sidebarMode, rememberWidth, toggleSidebar } from "./sidebar.js";
 
+// Worktrees go through the wt-worktree mod, which runs wt so its hooks run.
+function openWorktree(action) {
+  const space = spaces().find(s => s.active)?.id;
+  if (!space) return;
+  openOverlay({ mod: "wt-worktree", kind: "dialog",
+    ...(action === "switch" ? { width: 560, height: 480 } : { width: 460, height: 280 }),
+    props: { space, action } });
+}
+
 export default class SheetSide extends View {
   init(_props, cx) {
     const options = props();
@@ -25,6 +34,10 @@ export default class SheetSide extends View {
           for (;;) {
             const cmd = await nextCommand();
             if (cmd === "navigate") this.toggleNavigate(cx);
+            else if (cmd === "worktree-switch") openWorktree("switch");
+            else if (cmd === "worktree-remove") openWorktree("remove");
+            // Using cx ends this loop once a reload replaces the build.
+            cx.notify();
           }
         });
       }
