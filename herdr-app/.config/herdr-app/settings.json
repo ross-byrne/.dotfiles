@@ -3,8 +3,6 @@
   "sounds": {
     "enabled": false
   },
-  "font_size": 16,
-  "minimum_contrast": 1,
   "font": "Hack Nerd Font Mono",
   "ui_font": "Hack Nerd Font Mono",
   "layouts": {
@@ -15,6 +13,9 @@
       "pane_gaps": "off"
     }
   },
+  "font_size": 16,
+  "font_ligatures": false,
+  "minimum_contrast": 1,
   "font_weight": 400,
   "terminal_line_height": 1.2
 }
